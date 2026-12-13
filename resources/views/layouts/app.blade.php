@@ -12,6 +12,7 @@
             <span class="navbar-brand">Inventaris Barang</span>
             <div>
                 <a class="btn btn-sm btn-outline-light" href="{{ route('barang.index') }}">Barang</a>
+                <a class="btn btn-sm btn-outline-light" href="{{ route('transaksi.index') }}">Transaksi</a>
             </div>
         </div>
     </nav>
