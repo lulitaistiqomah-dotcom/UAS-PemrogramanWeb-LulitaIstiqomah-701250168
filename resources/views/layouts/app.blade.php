@@ -13,6 +13,7 @@
             <div>
                 <a class="btn btn-sm btn-outline-light" href="{{ route('barang.index') }}">Barang</a>
                 <a class="btn btn-sm btn-outline-light" href="{{ route('transaksi.index') }}">Transaksi</a>
+                <a class="btn btn-sm btn-outline-light" href="{{ route('laporan.index') }}">Laporan</a>
             </div>
         </div>
     </nav>
