@@ -15,6 +15,7 @@ class BarangController extends Controller
         foreach ($barangs as $b) {
             $totalNilai += $b->harga * $b->stok;
 
+
             switch (true) {
                 case $b->stok == 0:
                     $b->status = 'Habis';

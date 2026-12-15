@@ -47,7 +47,7 @@ class TransaksiController extends Controller
                 break;
             case 'keluar':
             case 'rusak':
-                $barang->stok -= $data['jumlah'];
+                $barang->stok -= $data['jumlahh'];
                 break;
         }
 
